@@ -10,6 +10,11 @@
     "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGP4//GiY1oyA78kw5kDy2NamhkUNRgOX9ttX1Gs7unDEFQa75AWrOLkBQBLjQ7cskK+HwAAAABJRU5ErkJggg=="
   },
   {
+    "slug": "sometimes-they-come-back-2022",
+    "posterImage": "/images/posters/sometimes-they-come-back-2022.jpg",
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGO4rCZ2X0/unbkcwz9Hm/99Lf99XBj+Twrb6qr5/3o5w9NkUxsGhjeZ2gBfxBEpsit2RwAAAABJRU5ErkJggg=="
+  },
+  {
     "slug": "the-stand-2020",
     "posterImage": "/images/posters/the-stand-2020.jpg",
     "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGPwyi1iUFBlUdVgqFuw2Ckp1SstjWHVtXunP3x99P8/AwM3GwMbA6e4EAAX1A3XxlqwtAAAAABJRU5ErkJggg=="
@@ -22,12 +27,12 @@
   {
     "slug": "in-the-tall-grass-2019",
     "posterImage": "/images/posters/in-the-tall-grass-2019.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGPgURRk4GPlkRdkYOBhYBBiY+BjYDDztLT3dxZRl2J48ejB/z9/3jx7CgBe/Qr2uj8oNQAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGOw8A8MzEtTc3dlOHhv5av/hydta2Gw8TZwDbLSNFRmEBMSFmLl42JgAwAqnAvllZ9VMQAAAABJRU5ErkJggg=="
   },
   {
     "slug": "it-chapter-two-2019",
     "posterImage": "/images/posters/it-chapter-two-2019.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGP4v3PKal9/AWV1hv+dmddnLdzaN4XBSVp2RnnN/7ldDIyc/FLCYlVaGgBh1w8bjc3XywAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGP4v3PKal9/fmV1hv+dmddnzd/aN5XBSVp2RnnN/7ldDIycfFLCYlVaGgBhlA8YcAumNAAAAABJRU5ErkJggg=="
   },
   {
     "slug": "pet-sematary-2019",
@@ -47,7 +52,7 @@
   {
     "slug": "1922-2017",
     "posterImage": "/images/posters/1922-2017.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGN48//z2//vnv5/zRCeEhKTl5VZlcGgb6imoK6lq6vCwMfOoCXAz83AAACbRQ309UdXjAAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGN48//z2//vnv5/xRCeEhyTl5VZlcGgb6imoK6lraPCwMfOoCXAx83AAACa4Q3u56f/aQAAAABJRU5ErkJggg=="
   },
   {
     "slug": "geralds-game-2017",
@@ -72,7 +77,7 @@
   {
     "slug": "the-mist-2017",
     "posterImage": "/images/posters/the-mist-2017.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAM0lEQVR4nAEoANf/AB40M1RuaEBWVQCJoJ3h//m72NAAo7u8x+/0m73AAAALEwARGj5pcnEGEdvguU1+AAAAAElFTkSuQmCC"
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAM0lEQVR4nAEoANf/AB40M1RuaD9WUgCJoJ3h//m61s8Ao7u8x+/0m72/AAALEwARGj5pcnAlEdLpKOhiAAAAAElFTkSuQmCC"
   },
   {
     "slug": "cell-2016",
@@ -97,12 +102,12 @@
   {
     "slug": "carrie-2013",
     "posterImage": "/images/posters/carrie-2013.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGOQ4OPN8HEX5eZk8LM0+//+aWdZLsP+2ZP+f331/8FlBh4WlvUTOhxNDQEjvxBSpFRyDAAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGOQ4OPN8PES5eZk8LM0+//+aWdZLsP+2ZP+f3n5//FVBl52tvUTOuxNDAEkaRBbCQaE6gAAAABJRU5ErkJggg=="
   },
   {
     "slug": "under-the-dome-2013",
     "posterImage": "/images/posters/under-the-dome-2013.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGMwsQ3zDc1mYFFmcE1InbxwWVnrBIZFC3qvn1z7//clBs8A2/R4x5wkKwAnYBA4jmQXhgAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGMwsQn1Cc1iYFFmcI1Pnjh/cUlzH8P8eV2Xjq76//08g4e/dWqcQ1aCJQAjdQ/87kmDHwAAAABJRU5ErkJggg=="
   },
   {
     "slug": "children-of-the-corn-genesis-2011",
@@ -112,7 +117,7 @@
   {
     "slug": "haven-2010",
     "posterImage": "/images/posters/haven-2010.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGPgF5RNSi6wtfNlcPMIXb5iS1JyAUNVTcePX/937D7FwMDIf/riDRUNIwAhIRAENfrYUQAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGMQk1LNzKpwcw9j8AmIXbFia0ZmOUN9Y+/PX/937j3DwMErcfbKbV0jGwAx6hDP7Fqh8wAAAABJRU5ErkJggg=="
   },
   {
     "slug": "dolans-cadillac-2009",
@@ -132,12 +137,12 @@
   {
     "slug": "no-smoking-2007",
     "posterImage": "/images/posters/no-smoking-2007.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAM0lEQVR4nAEoANf/AIB4X9XSqfr81AD//9GjjGLl3bIAycCVdmRGgn9oABsVCh4bFwIDBdYaEoF8wi5LAAAAAElFTkSuQmCC"
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAM0lEQVR4nAEoANf/AIB4X9XSqfr81AD//9Gji2Ll3bIAycCXdmRGg39oABsVCh4bFwIDBdYwEoM2Ek/SAAAAAElFTkSuQmCC"
   },
   {
     "slug": "1408-2007",
     "posterImage": "/images/posters/1408-2007.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGOwFud4s6tCl4uBocBE5f/LpVMCbBjmZwXurow4XhDGUBZqJ87AYCXMAQAb8A0NL6biUQAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGOwFud4s6tCl4uBochU9f/LpVMCbBjmpfnvrow4XhDOUBpqK87AYCXMAQAb3w0J2VQ7QwAAAABJRU5ErkJggg=="
   },
   {
     "slug": "desperation-2006",
@@ -167,12 +172,12 @@
   {
     "slug": "kingdom-hospital-2004",
     "posterImage": "/images/posters/kingdom-hospital-2004.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGNQZmAo4xFV5BdmyC9umeDqHZNVxuBS2fP4//85m7YwiKjrzFy3QUNbBwDpOg3Jj4ujjgAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGNQZmAo4xFV5BdmyC9qnuDqHZNVxuBS2fP4//85m7YwiKjrzFy3QUNbBwDpAw3HUV3mlwAAAABJRU5ErkJggg=="
   },
   {
     "slug": "the-diary-of-ellen-rimbauer-2003",
     "posterImage": "/images/posters/the-diary-of-ellen-rimbauer-2003.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAC4jAAAuIwF4pT92AAAAMUlEQVR4nGP49/7+/2+vPzy5wTC7rWLL/K5Yf2eGluYqLw93fiYGBkdLFXNdOSUJBgDGIxCD5gOSuQAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAC4jAAAuIwF4pT92AAAAMUlEQVR4nGP49/7+/2+vPzy5wTC7vWLr/K44fxeGluYqLw93fiYGBkdLFXNdOSUJBgDGhRCHWEEAqwAAAABJRU5ErkJggg=="
   },
   {
     "slug": "dreamcatcher-2003",
@@ -182,7 +187,7 @@
   {
     "slug": "the-dead-zone-2002",
     "posterImage": "/images/posters/the-dead-zone-2002.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAA9hAAAPYQGoP6dpAAAAM0lEQVR4nAEoANf/APz16NrHp/747AD269Wvj1D99eIAx8bDzcKtysnHAFJRVQAMGl1fYzyiGD9DMyD3AAAAAElFTkSuQmCC"
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAA9hAAAPYQGoP6dpAAAAM0lEQVR4nAEoANf/APz16NfFpP/77gD269WqiEv89OIAxcTBy8CryMfEAE5OUQADFVhaXjijF++a7MViAAAAAElFTkSuQmCC"
   },
   {
     "slug": "carrie-2002",
@@ -202,7 +207,7 @@
   {
     "slug": "children-of-the-corn-revelation-2001",
     "posterImage": "/images/posters/children-of-the-corn-revelation-2001.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGNgYmZISvXgF+Jk4Odk+PN9mYamIIOGEuf/v/MM9AQYZKWY1s/w0NHhBwC1cgncv+1vAwAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGNgYmZISHUXFOZm4GJn+PN9qbaOMIOmEvf/v/NMjAQZZKWYN832NDQQBAC2YQn9Y58u4gAAAABJRU5ErkJggg=="
   },
   {
     "slug": "hearts-in-atlantis-2001",
@@ -232,7 +237,7 @@
   {
     "slug": "apt-pupil-1998",
     "posterImage": "/images/posters/apt-pupil-1998.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGOISCuonrZcz9iMoTQi9uf//8VJMQxhliazJvWLikkyMDMwyMoqCAqKAAAuJAwlGId4rgAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGOISCuonrZcz9iMoTQi9uf//8VJMQxhlsazJvWLikkyMDMwyMrKCQqKAAAuCwwimdDSKgAAAABJRU5ErkJggg=="
   },
   {
     "slug": "children-of-the-corn-v-fields-of-terror-1998",
@@ -252,7 +257,7 @@
   {
     "slug": "the-night-flier-1997",
     "posterImage": "/images/posters/the-night-flier-1997.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMElEQVR4nGP49+tVZV31/38vGOKig9l5BXPzshhMLC2s3X0ZmZgZglwNfCwVDRQFAFyRDPjc1stwAAAAAElFTkSuQmCC"
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMElEQVR4nGP48+tFZW31/3/PGOKiA9l5BXMLshhMLC2s3X0ZmZgZAl31va0V9JX4AVt8DO79FpYwAAAAAElFTkSuQmCC"
   },
   {
     "slug": "thinner-1996",
@@ -315,9 +320,9 @@
     "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAM0lEQVR4nAEoANf/AP+qlf/k1/+gkgD/o37EfGi3VVIA7LRr56JxJgAAAMORWzwaDh4AANXjEqzVhFZAAAAAAElFTkSuQmCC"
   },
   {
-    "slug": "sleepwalkers-1992",
-    "posterImage": "/images/posters/sleepwalkers-1992.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAM0lEQVR4nAEoANf/AJCL+Zip/ycuVgCbeLj/5/+WcKgAOiVAkWminmafAAoOFAUICwQGBopqD5DnA+ydAAAAAElFTkSuQmCC"
+    "slug": "stephen-kings-sleepwalkers-1992",
+    "posterImage": "/images/posters/stephen-kings-sleepwalkers-1992.jpg",
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAM0lEQVR4nAEoANf/AI+K+Zip/ycuVgCbeLj/5/+Vb6cAOSM9kWminWWfAAoOEwUICQQGBolJD4BhHwtQAAAAAElFTkSuQmCC"
   },
   {
     "slug": "the-lawnmower-man-1992",
@@ -333,11 +338,6 @@
     "slug": "golden-years-1991",
     "posterImage": "/images/posters/golden-years-1991.jpg",
     "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGP4/3Lj/7Vd/1tjGKLmRjH4qUnbiDOk3amSLrf2XxbJwKCsyMDPwCDHCABkYw0sx60lEgAAAABJRU5ErkJggg=="
-  },
-  {
-    "slug": "sometimes-they-come-back-1991",
-    "posterImage": "/images/posters/sometimes-they-come-back-1991.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGO4rCZ2X0/unbkcwz9Hm/99Lf99XBj+Twrb6qr5/3o5w9NkUxsGhjeZ2gBfxBEpsit2RwAAAABJRU5ErkJggg=="
   },
   {
     "slug": "misery-1990",
@@ -387,7 +387,7 @@
   {
     "slug": "silver-bullet-1985",
     "posterImage": "/images/posters/silver-bullet-1985.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGNgYBWcufyUtZUlw8zF259//p+ZVclgauOdmlZpY+HBoKqq6ujkxM7KCAAqngzkLpVQFwAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGNgYBVetvWarY01w+LVhz79+Z+dU8NgZuOdlVNnb+XNoK6u7uLmxs7GCAA4jA12lA7DmgAAAABJRU5ErkJggg=="
   },
   {
     "slug": "cats-eye-1985",
@@ -417,12 +417,12 @@
   {
     "slug": "cujo-1983",
     "posterImage": "/images/posters/cujo-1983.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGMQ5uM9NHlymK0lQ6Gj/v83t/6fWsFQG+/3/8mR/uwIBhlRgQpfG3ZWVgBMkQ9wAJtQBAAAAABJRU5ErkJggg=="
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMUlEQVR4nGMQ5uM9MGlCmK0lQ6Gj/v83t/6fXs5QG+/3//Hh/uwIBhlRgQpfK3ZWVgBLnA9mySkcOAAAAABJRU5ErkJggg=="
   },
   {
     "slug": "the-woman-in-the-room-1983",
     "posterImage": "/images/posters/the-woman-in-the-room-1983.jpg",
-    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMElEQVR4nGPwczBWVVZytbVkCHW34Obk+f/3LQM7t6CyqsaiWW0MDKy89s6uTMxcAL/7CQGYe7p1AAAAAElFTkSuQmCC"
+    "posterBlurData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAECAIAAADETxJQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAMElEQVR4nGPwczBWVVZytbVkCHW34Obk+f/3LQMLt6CyqvqiWW0MjOx89s6uTMzsAL/RCP65ms6dAAAAAElFTkSuQmCC"
   },
   {
     "slug": "creepshow-1982",
