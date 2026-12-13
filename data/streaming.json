@@ -355,7 +355,7 @@
   },
   {
     "tmdbId": 474350,
-    "title": "It Chapter Two",
+    "title": "IT Chapter Two",
     "justWatchId": "tm348986",
     "offers": [
       {
@@ -693,7 +693,7 @@
   },
   {
     "tmdbId": 346364,
-    "title": "It",
+    "title": "IT",
     "justWatchId": "tm244208",
     "offers": [
       {
@@ -2062,8 +2062,8 @@
       {
         "platform": "OTHER",
         "linkType": "BUY",
-        "url": "https://www.amazon.com/dp/B00HCIJBJE?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-        "price": "$6.61",
+        "url": "https://www.amazon.com/dp/B001J8N8D8?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+        "price": "$49.48",
         "quality": null,
         "country": "US"
       }
@@ -3629,7 +3629,7 @@
         "linkType": "RENT",
         "url": "https://tv.apple.com/us/movie/children-of-the-corn-iii-urban-harvest/umc.cmc.3oa99b6x6pyb55p1fv0u97pz7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1520290958",
         "price": "$3.99",
-        "quality": "HD",
+        "quality": "SD",
         "country": "US"
       },
       {
@@ -3637,15 +3637,7 @@
         "linkType": "RENT",
         "url": "https://athome.fandango.com/content/browse/details/Children-of-the-Corn-III-Urban-Harvest/23166",
         "price": "$3.99",
-        "quality": "SD",
-        "country": "US"
-      },
-      {
-        "platform": "OTHER",
-        "linkType": "BUY",
-        "url": "https://www.amazon.com/dp/B0002Z9YS2?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-        "price": "$8.85",
-        "quality": null,
+        "quality": "HD",
         "country": "US"
       },
       {
@@ -3670,6 +3662,14 @@
         "url": "https://athome.fandango.com/content/browse/details/Children-of-the-Corn-III-Urban-Harvest/23166",
         "price": "$12.99",
         "quality": "SD",
+        "country": "US"
+      },
+      {
+        "platform": "OTHER",
+        "linkType": "BUY",
+        "url": "https://www.amazon.com/dp/B0002Z9YS2?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+        "price": "$57.84",
+        "quality": null,
         "country": "US"
       }
     ]
@@ -4762,8 +4762,8 @@
       {
         "platform": "OTHER",
         "linkType": "BUY",
-        "url": "https://www.amazon.com/dp/B0BSXR77JG?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-        "price": "$14.21",
+        "url": "https://www.amazon.com/dp/B002XUBDZ6?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+        "price": "$8.98",
         "quality": null,
         "country": "US"
       },
@@ -4772,7 +4772,7 @@
         "linkType": "BUY",
         "url": "https://tv.apple.com/us/movie/the-running-man/umc.cmc.783yh8n1bffdclcgcu9kko7km?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A291745447",
         "price": "$14.99",
-        "quality": "SD",
+        "quality": "4K",
         "country": "US"
       },
       {
@@ -5418,8 +5418,8 @@
       {
         "platform": "OTHER",
         "linkType": "BUY",
-        "url": "https://www.amazon.com/dp/6305972591?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-        "price": "$23.75",
+        "url": "https://www.barnesandnoble.com/w/dvd-children-of-the-corn-kiersch/3632440",
+        "price": "$39.99",
         "quality": null,
         "country": "US"
       }
